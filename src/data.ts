@@ -14,7 +14,7 @@ export const profile = {
 };
 
 export const intro =
-  'Software engineer at Ethara AI, where I build Python tooling for LLM post-training (SFT and RLHF) and lead a 10+ person AI data quality team. Before that I shipped a secure RAG platform, a multimodal pricing model and a transformer written from scratch, and first-authored an IEEE paper on diffusion models.';
+  'Software engineer at Ethara AI. I have created 50+ evaluation data bundles that frontier LLMs fail, reviewed 100+ as Quality Lead of a 10+ person team, and I build Python tooling for LLM post-training (SFT and RLHF). Before that I shipped a secure RAG platform, a multimodal pricing model and a transformer written from scratch, and first-authored an IEEE paper on diffusion models.';
 
 export const about = [
   'Most of my work sits where models meet data: deciding what good output looks like, writing the rubrics that measure it, and building the tools that catch failures before they reach a training run. I like problems where careful evaluation matters as much as the model itself.',
@@ -30,10 +30,11 @@ export const experience: Role[] = [
     place: 'Delhi',
     dates: 'Jul 2026 – present',
     points: [
-      'Build and maintain Python tooling and automation that streamline quality assurance for LLM post-training pipelines.',
-      'Lead the AI data quality function as Quality Lead: a team of 10+ reviewers, task allocation, performance tracking, onboarding and the quality standards the team works to.',
+      'Created 50+ adversarial AI evaluation data bundles that frontier LLMs fail.',
+      'As Quality Lead, reviewed 100+ data bundles and lead a team of 10+ reviewers: task allocation, performance tracking, onboarding and the quality standards the team works to.',
+      'Researched techniques that expose frontier-model failure modes and applied them to the design of evaluation tasks.',
       'Review and debug complex LLM training and evaluation tasks, using Claude and other frontier LLMs to refine prompts, responses and evaluation rubrics.',
-      'Ship containerized tooling on AWS (Docker, EC2, S3, ECS) through CI/CD with pytest, code review and Agile sprints.',
+      'Build Python tooling that automates quality assurance for LLM post-training pipelines, shipped on AWS (Docker, EC2, S3, ECS) through CI/CD with pytest and code review.',
     ],
   },
   {
