@@ -3,7 +3,7 @@
 export const profile = {
   name: 'Yash Handa',
   role: 'AI/ML engineer: LLM post-training, evaluation and RAG',
-  location: 'Delhi, India',
+  location: 'Gurugram, India',
   email: 'hyash2455@gmail.com',
   resume: 'Yash_Handa_Resume.pdf',
   links: {
@@ -27,7 +27,7 @@ export const experience: Role[] = [
   {
     title: 'Software Engineer',
     org: 'Ethara AI',
-    place: 'Delhi',
+    place: 'Gurugram',
     dates: 'Jul 2026 – present',
     points: [
       'Created 50+ adversarial AI evaluation data bundles that frontier LLMs fail.',
@@ -40,7 +40,7 @@ export const experience: Role[] = [
   {
     title: 'LLM Post-Training Intern',
     org: 'Ethara AI',
-    place: 'Delhi',
+    place: 'Gurugram',
     dates: 'Feb 2026 – Jun 2026',
     points: [
       'Executed post-training workflows for large language models with supervised fine-tuning (SFT) and RLHF.',
